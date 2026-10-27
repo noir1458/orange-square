@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { root, readCatalog, readDesign, localPath, tokenCss } from './library.mjs';
-import { exportPlainCards } from './plain-cards.mjs';
+import { exportOrangeCards } from './orange-cards.mjs';
 
 export function exportStyle(entry) {
   const {document,design,dark} = readDesign(entry);
@@ -16,7 +16,7 @@ export function exportStyle(entry) {
     fs.writeFileSync(path.join(example,'assets/tokens.css'),css);
     fs.copyFileSync(path.join(folder,'components.css'),path.join(example,'assets/ui.css'));
     fs.writeFileSync(path.join(example,'downloads/DESIGN.md'),document);
-    if (entry.id === 'plain-gov') exportPlainCards(design,example);
+    if (entry.id === 'orange-square') exportOrangeCards(design,example);
   }
   return entry.id;
 }

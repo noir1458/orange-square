@@ -80,7 +80,7 @@
 
 ## Colors
 
-배경·표면·본문·강조색의 역할과 조합을 설명한다. 어두운 모드가 필요하면 PLAIN 문서처럼 dark-colors 블록을 추가한다.
+배경·표면·본문·강조색의 역할과 조합을 설명한다. 어두운 모드가 필요하면 Orange Square 문서처럼 dark-colors 블록을 추가한다.
 
 ## Typography
 

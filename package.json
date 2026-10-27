@@ -1,6 +1,6 @@
 {
-  "name": "personal-design-library",
-  "version": "0.1.0",
+  "name": "orange-square",
+  "version": "0.1.1",
   "private": true,
   "description": "Reusable personal design styles for blogs, web apps, and carousels",
   "type": "module",
