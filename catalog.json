@@ -5,13 +5,17 @@
     {
       "id": "orange-square",
       "name": "Orange Square",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "ready",
-      "description": "GOV.UK의 명확한 구조와 무채색·주황색을 개인 블로그에 적용한 첫 스타일",
-      "media": ["blog", "webapp", "carousel"],
+      "description": "따뜻한 흰 바탕·주황색 강조·직선·0px 모서리로 구성한 디자인 스타일",
+      "media": [
+        "blog",
+        "webapp",
+        "carousel"
+      ],
       "design": "styles/orange-square/DESIGN.md",
       "example": "examples/orange-square",
-      "preview": "previews/orange-square/first-look.jpg"
+      "preview": "previews/orange-square/v0.1.2/overview-desktop.jpg"
     }
   ]
 }

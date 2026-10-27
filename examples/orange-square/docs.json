@@ -1,0 +1,82 @@
+{
+  "layout": "square",
+  "title": "색상과 형태,\n명확한 규칙.",
+  "intro": "색상·타이포그래피·레이아웃을\n역할과 수치로 설명합니다.",
+  "articles": [
+    {
+      "id": "color",
+      "filter": "색상",
+      "category": "색상",
+      "file": "article.html",
+      "title": "색상 역할과 대비 기준",
+      "summary": "따뜻한 흰 바탕과 짙은 글자, 주황색 강조를 역할에 따라 배치합니다. 색상을 바꿔도 정보 위계와 조작 상태를 유지하는 기준입니다.",
+      "sections": [
+        {
+          "id": "roles",
+          "heading": "색상은 역할로 구분합니다",
+          "html": "<p>Orange Square는 배경·글자·강조·상태를 각각의 역할로 나눕니다. 큰 면적은 밝은 무채색으로 유지하고, 주황색은 주요 행동이나 선택 상태에 집중합니다. 본문 링크는 밑줄로도 식별합니다.</p><div class=\"table-scroll\"><table><thead><tr><th>역할</th><th>값</th><th>적용</th></tr></thead><tbody><tr><td>바탕</td><td>#FAF9F6</td><td>페이지 전체</td></tr><tr><td>글자</td><td>#191815</td><td>본문과 주요 선</td></tr><tr><td>보조 글자</td><td>#625F58</td><td>도움말과 메타 정보</td></tr><tr><td>강조</td><td>#C94712</td><td>주요 행동</td></tr><tr><td>초점</td><td>#FFDD00</td><td>키보드 조작 위치</td></tr></tbody></table></div><p>장식용 구분선과 입력 테두리는 구분합니다. 옅은 선은 콘텐츠를 나누는 데 쓰고, 조작 요소에는 식별 가능한 짙은 2px 테두리를 사용합니다.</p>"
+        },
+        {
+          "id": "tokens",
+          "heading": "값보다 역할을 참조합니다",
+          "html": "<p>컴포넌트에서는 색상 코드를 반복 입력하기보다 역할 이름을 참조합니다. 밝은 테마와 어두운 테마에 같은 이름을 사용하면 표면과 글자를 한 쌍으로 바꿀 수 있습니다.</p><div class=\"code-block\"><div class=\"code-toolbar\"><span>CSS / DESIGN TOKENS</span><button class=\"copy-button\" type=\"button\" data-copy-code>코드 복사</button></div><pre><code>.primary-action {\n  background: var(--color-accent);\n  color: var(--color-on-accent);\n  border: 2px solid var(--color-accent);\n  border-radius: 0;\n}\n\na { text-decoration: underline; }</code></pre><p class=\"code-status\" role=\"status\" aria-live=\"polite\"></p></div>"
+        },
+        {
+          "id": "states",
+          "heading": "상태에는 문구와 형태를 더합니다",
+          "html": "<p>오류는 빨간색 테두리와 오류 문구를 함께 표시합니다. 완료 상태에도 안내 문구를 제공하고, 선택된 필터는 채움과 선택 상태를 함께 바꿉니다. 색상만으로 상태를 전달하지 않습니다.</p><blockquote>강조색의 면적보다, 사용되는 위치가 정보 위계를 만듭니다.</blockquote><p>어두운 테마에서는 강조색과 그 위 글자를 함께 전환합니다. 본문·보조 글자·버튼·초점·오류 조합을 각각 확인하며 실제 배경 위의 대비를 검토합니다.</p>"
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "filter": "글자",
+      "category": "글자",
+      "file": "article-typography.html",
+      "title": "타이포그래피와 간격의 위계",
+      "summary": "제목은 크게, 본문은 안정적으로 구성합니다. 글자 크기·굵기·행간과 반복되는 간격이 읽는 순서를 만듭니다.",
+      "sections": [
+        {
+          "id": "scale",
+          "heading": "크기와 굵기로 순서를 만듭니다",
+          "html": "<p>전시 제목은 72px, 페이지 제목은 48px, 절 제목은 32px를 기준으로 합니다. 본문은 18px, 보조 정보는 14px를 기본으로 사용합니다. 모든 요소를 굵게 만들기보다 제목과 본문의 차이를 분명하게 둡니다.</p><div class=\"table-scroll\"><table><thead><tr><th>역할</th><th>값</th><th>적용</th></tr></thead><tbody><tr><td>전시 제목</td><td>72px / 800</td><td>스타일 소개</td></tr><tr><td>페이지 제목</td><td>48px / 800</td><td>페이지의 주제</td></tr><tr><td>절 제목</td><td>32px / 700</td><td>내용 단위</td></tr><tr><td>본문</td><td>18px / 400</td><td>문단</td></tr><tr><td>보조 정보</td><td>14px / 400</td><td>도움말</td></tr></tbody></table></div><p>시스템 서체를 사용하며 한글·영문·숫자가 함께 있는 문장을 확인합니다. 서체를 바꿀 때는 같은 글자 크기에서도 줄바꿈과 문단 높이가 달라질 수 있습니다.</p>"
+        },
+        {
+          "id": "rhythm",
+          "heading": "행간과 문단 간격을 분리합니다",
+          "html": "<p>기본 UI 본문 행간은 1.75, 긴 문서를 읽는 본문은 1.85를 사용합니다. 문단 사이에는 본문 크기 기준 1.25em 간격을 두고, 절 제목 앞의 간격은 문단 간격보다 크게 둡니다.</p><div class=\"code-block\"><div class=\"code-toolbar\"><span>CSS / DESIGN TOKENS</span><button class=\"copy-button\" type=\"button\" data-copy-code>코드 복사</button></div><pre><code>.prose {\n  max-width: 720px;\n  font-size: 18px;\n  line-height: 1.85;\n}\n.prose p + p { margin-top: 1.25em; }</code></pre><p class=\"code-status\" role=\"status\" aria-live=\"polite\"></p></div><p>문단의 길이가 달라도 제목·본문·보조 정보의 순서를 유지합니다. 링크에는 밑줄을 제공하고 긴 주소와 코드가 페이지 전체의 너비를 밀어내지 않도록 합니다.</p>"
+        },
+        {
+          "id": "responsive",
+          "heading": "모바일에서도 본문 크기를 유지합니다",
+          "html": "<p>좁은 화면에서는 전시 제목 42px, 페이지 제목 34px를 기준으로 조정합니다. 본문은 18px를 유지합니다. 긴 제목은 여러 줄로 흐르게 하고 제목 링크 전체가 한 영역으로 이어지게 합니다.</p><blockquote>작은 화면은 글자를 작게 만드는 이유가 아니라, 구성을 다시 정하는 조건입니다.</blockquote><p>5·10·15·20·30·40·60·80px 간격을 반복합니다. 요소 사이의 관계가 가까울수록 작은 간격을, 새로운 절이 시작될수록 큰 간격을 사용합니다.</p>"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "filter": "레이아웃",
+      "category": "레이아웃",
+      "file": "article-layout.html",
+      "title": "선과 여백으로 구성하는 레이아웃",
+      "summary": "최대 너비와 읽기 열, 직선과 반복 간격으로 화면을 구성합니다. 목록·본문·입력 화면을 같은 규칙으로 연결합니다.",
+      "sections": [
+        {
+          "id": "columns",
+          "heading": "전체 너비와 읽기 열을 나눕니다",
+          "html": "<p>전체 콘텐츠는 최대 1120px, 읽기 열은 최대 720px를 기준으로 합니다. 바깥 여백은 데스크톱 40px, 모바일 20px를 사용합니다. 넓은 화면에서도 문단의 길이가 무한히 늘어나지 않도록 제한합니다.</p><div class=\"table-scroll\"><table><thead><tr><th>역할</th><th>값</th><th>적용</th></tr></thead><tbody><tr><td>전체 콘텐츠</td><td>1120px</td><td>소개·목록·컴포넌트</td></tr><tr><td>읽기 열</td><td>720px</td><td>긴 문단</td></tr><tr><td>바깥 여백</td><td>40px / 20px</td><td>데스크톱 / 모바일</td></tr><tr><td>모서리</td><td>0px</td><td>모든 기본 표면</td></tr></tbody></table></div><p>목록은 분류·제목·설명·메타 정보 순으로 배치합니다. 좁은 화면에서는 한 열로 전환하고 제목과 설명의 너비를 충분히 확보합니다.</p>"
+        },
+        {
+          "id": "boundaries",
+          "heading": "선의 두께로 역할을 구분합니다",
+          "html": "<p>일반 구분선은 1px, 조작 요소의 테두리는 2px, 중요한 절의 시작은 3px를 사용합니다. 그림자 없이도 배경·선·순서로 내용의 경계를 드러냅니다.</p><blockquote>화면의 구조는 같은 선과 같은 간격을 반복할 때 또렷해집니다.</blockquote><p>모든 항목을 상자에 넣기보다 필요한 곳에만 경계를 둡니다. 문서에서는 제목과 여백으로 절을 나누고 입력 영역에서는 라벨과 테두리로 조작 위치를 구분합니다.</p>"
+        },
+        {
+          "id": "interaction",
+          "heading": "초점과 긴 콘텐츠를 확인합니다",
+          "html": "<p>키보드 초점은 노란 배경과 짙은 외곽선으로 표시합니다. 버튼·링크·입력·필터를 순서대로 이동할 때 현재 위치가 가려지지 않아야 합니다. 버튼은 최소 44px 높이를 기준으로 합니다.</p><p>긴 코드는 코드 영역 안에서만 가로 스크롤하고, 넓은 표도 별도의 스크롤 영역을 사용합니다. 페이지 전체가 옆으로 밀리는지 모바일 너비에서 확인합니다.</p><p>소개·목록·본문·컴포넌트·카드뉴스가 같은 색상과 형태를 공유하면서도 각 화면의 정보량에 맞는 배치를 사용하도록 구성합니다.</p>"
+        }
+      ]
+    }
+  ]
+}

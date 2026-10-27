@@ -1,79 +1,87 @@
 # Orange Square
 
-블로그, 개인 웹서비스, 카드뉴스에 골라 쓸 수 있는 디자인 스타일 모음입니다. 스타일별 규칙·디자인 값·공통 UI·적용 예시를 함께 관리합니다.
+따뜻한 흰 바탕·짙은 글자·주황색 강조·직선으로 구성한 디자인 시스템입니다. 큰 제목과 반복되는 간격, 구분선으로 정보 위계를 만듭니다.
 
-## 스타일 목록
+`orange-square` · **v0.1.2** · 정적 HTML / CSS / JavaScript
 
-| 스타일 | 버전 | 상태 | 용도 | 디자인 규칙 |
-| --- | --- | --- | --- | --- |
-| **Orange Square** (`orange-square`) | 0.1.1 | ready | 블로그·웹서비스·카드뉴스 | [DESIGN.md](styles/orange-square/DESIGN.md) |
+![Orange Square — 색상·형태·컴포넌트 소개](previews/orange-square/v0.1.2/overview-desktop.jpg)
 
-GOV.UK의 명료한 구조와 참고 사진의 무채색·주황색 조합을 바탕으로 만든 첫 스타일입니다.
+[모바일 소개](previews/orange-square/v0.1.2/overview-mobile.jpg) · [문서 목록](previews/orange-square/v0.1.2/documents-desktop.jpg) · [모바일 문서](previews/orange-square/v0.1.2/documents-mobile.jpg) · [어두운 테마](previews/orange-square/v0.1.2/documents-dark.jpg) · [컴포넌트](previews/orange-square/v0.1.2/components-desktop.jpg) · [카드뉴스](previews/orange-square/v0.1.2/carousel-desktop.jpg)
 
-![Orange Square 미리보기](previews/orange-square/first-look.jpg)
+## 디자인 기준
 
-[블로그](previews/orange-square/blog-desktop.jpg) · [모바일](previews/orange-square/blog-mobile.jpg) · [카드뉴스](previews/orange-square/carousel-desktop.jpg) · [어두운 테마](previews/orange-square/blog-dark.jpg)
+| 요소 | 기본값과 규칙 |
+| --- | --- |
+| 바탕 / 글자 | `#FAF9F6` / `#191815` |
+| 강조 / 초점 | `#C94712` / `#FFDD00` |
+| 보조 글자 / 구분선 | `#625F58` / `#D5D2CC` |
+| 글자 크기 | 전시 72px · 제목 48px · 절 32px · 본문 18px |
+| 본문 행간 | 기본 UI 1.75 · 긴 문서 1.85 |
+| 간격 | 5 · 10 · 15 · 20 · 30 · 40 · 60 · 80px |
+| 모서리 / 선 | 모서리 0px · 구분선 1px · 조작 요소 테두리 2px |
+| 깊이 | 기본 그림자 없음, 선·바탕·여백으로 구분 |
+| 너비 / 바깥 여백 | 전체 1120px · 읽기 열 720px / 데스크톱 40px · 모바일 20px |
 
-`catalog.json`에서 스타일 ID, 버전, 상태와 경로를 확인합니다. 새 스타일은 별도 폴더에 추가합니다.
+모서리는 직각으로 유지하고 본문 링크에는 밑줄을 제공합니다. 주황색은 주요 행동과 선택 상태에 사용합니다. 밝은·어두운 테마를 제공하며 키보드 초점은 노란색과 짙은 외곽선으로 표시합니다.
 
-## 선택해서 사용하기
+정확한 밝은·어두운 테마 값과 사용 규칙은 [DESIGN.md](styles/orange-square/DESIGN.md)에 있습니다. 시스템 서체를 사용하며 외부 폰트 요청은 없습니다.
 
-1. 카탈로그에서 스타일을 고릅니다.
-2. 해당 DESIGN.md와 적용 매체의 가이드를 읽습니다.
-3. `examples/<id>/`와 `previews/<id>/`를 함께 확인합니다.
-4. 필요한 규칙·공통 UI를 적용하고 소비 프로젝트에 스타일 ID와 버전을 기록합니다.
+## 화면과 구성 요소
 
-AI에게는 “`styles/orange-square/DESIGN.md`와 `guides/blog.md`를 읽고 `examples/orange-square/article.html`을 참고해 내 블로그에 적용해줘. 스타일 버전은 0.1.1으로 기록해줘.”처럼 요청할 수 있습니다.
+예시 콘텐츠는 색상·타이포그래피·표면·컴포넌트·레이아웃을 설명합니다.
 
-`AGENTS.md`에도 읽기·수정 순서가 있습니다. 실제 사용자의 블로그 저장소·게시글에는 아직 연결하지 않았습니다. 예시 글과 날짜는 샘플입니다.
+| 화면 | 확인할 내용 |
+| --- | --- |
+| [스타일 소개](examples/orange-square/index.html) | 팔레트·글자·간격·형태 |
+| [문서 목록](examples/orange-square/blog.html) | 목록 위계·검색·분류·빈 결과 |
+| [디자인 문서](examples/orange-square/article.html) | 색상 역할과 대비 기준, 문단·목차·코드·표 |
+| [타이포그래피](examples/orange-square/article-typography.html) | 글자 크기·행간·읽기 너비 |
+| [레이아웃](examples/orange-square/article-layout.html) | 간격·경계·반응형 구성 |
+| [컴포넌트](examples/orange-square/components.html) | 버튼·라벨·입력·선택·초점·오류·완료 |
+| [카드뉴스](examples/orange-square/carousel.html) | 1080 × 1350 비율의 디자인 원칙 3장과 SVG |
 
-## 화면 열기
+폼은 컴포넌트 이름·분류·표시 범위·상태 라벨을 조작하는 데모입니다. 입력값과 테마 선택은 현재 브라우저에 저장합니다.
 
-저장소 폴더에서 아래 명령을 실행하고 `http://localhost:8080`을 엽니다. 외부 패키지 설치 없이 정적 HTML/CSS/JavaScript로 동작합니다.
+![Orange Square — 디자인 문서의 본문 구성](previews/orange-square/v0.1.2/article-desktop.jpg)
+
+## 실행과 수정
+
+저장소에서 다음 명령을 실행하고 `http://localhost:8080`을 엽니다.
 
 ```sh
 python3 -m http.server 8080 --directory examples/orange-square
 ```
 
-예시: `index.html`(스타일), `components.html`(공통 UI), `blog.html`(글 목록), `article.html`(긴 글), `carousel.html`(카드뉴스).
-
-## 새 스타일 추가하기
-
-Node.js 20 이상에서 다음 명령으로 독립된 초안을 만듭니다.
+색상·글자·간격 값은 DESIGN.md에서, 공통 UI는 `styles/orange-square/components.css`에서 수정합니다. 문서 예시의 원본은 `examples/orange-square/docs.json`입니다.
 
 ```sh
-node scripts/new-style.mjs editorial --name "Editorial"
+node scripts/export.mjs orange-square
+python3 scripts/build-docs.py
+npm run check
+npm test
 ```
 
-`styles/editorial/`과 카탈로그의 draft 항목이 추가됩니다. 초기 값은 출발점입니다. 규칙·예시·미리보기를 다듬은 뒤 상태를 ready로 바꿉니다. 자세한 절차는 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
+내보내기·검증에는 Node.js 20 이상, 문서 생성에는 Python 3를 사용합니다. 생성된 CSS와 다운로드용 DESIGN.md는 원본에서 다시 만듭니다.
 
-```sh
-node scripts/export.mjs editorial  # 선택한 스타일 내보내기
-node scripts/export.mjs --all      # 전체 스타일 갱신
-npm run check                     # 카탈로그·토큰·경로 확인
-npm test                          # 추가·분리 동작 검증
-```
+## 파일 안내
 
-## 폴더 구조
+| 경로 | 내용 |
+| --- | --- |
+| [DESIGN.md](styles/orange-square/DESIGN.md) | 디자인 값과 사용 이유의 원본 |
+| [공통 UI](styles/orange-square/components.css) | 컴포넌트와 상태 스타일 |
+| [문서 콘텐츠](examples/orange-square/docs.json) | 디자인 설명과 본문 구조 |
+| `examples/orange-square/assets/site.css` | 예시 화면의 배치 |
+| `previews/orange-square/v0.1.2/` | 현재 버전의 실제 화면 캡처 |
+| [catalog.json](catalog.json) | 스타일 ID·버전·경로 |
+| [guides](guides/) | 문서·웹 UI·카드뉴스 적용 가이드 |
 
-```text
-catalog.json                 스타일 목록
-styles/<id>/DESIGN.md         디자인 값과 사용 규칙의 원본
-styles/<id>/components.css    공통 UI 원본
-styles/<id>/tokens.css        원본에서 생성한 CSS
-examples/<id>/               실행 가능한 예시
-previews/<id>/               화면 캡처
-guides/                      매체별 적용 가이드
-templates/                   새 스타일의 시작점
-scripts/                     추가·내보내기·검증 도구
-```
+다른 화면에 적용할 때는 DESIGN.md와 해당 매체 가이드를 함께 사용하고 스타일 ID·버전을 기록합니다. 새 스타일 추가는 [CONTRIBUTING.md](CONTRIBUTING.md), 수정 순서는 [AGENTS.md](AGENTS.md)를 따릅니다.
 
-정확한 값은 DESIGN.md의 JSON 형식 YAML front matter에 있습니다. 어두운 모드는 같은 문서의 dark-colors 블록에 둡니다. 생성한 CSS 대신 원본을 수정하고 다시 내보냅니다. Google Labs의 DESIGN.md 형식을 참고했으며 전체 명세 호환성을 인증한 것은 아닙니다.
+## 참고
 
-## 출처와 검증
+- [GOV.UK Design System](https://design-system.service.gov.uk/): 명료한 구조와 컴포넌트 구성
+- [GOV.UK spacing](https://design-system.service.gov.uk/styles/spacing/): 5px 기반 간격의 접근
+- [GOV.UK colour](https://design-system.service.gov.uk/styles/colour/): 색상 역할과 초점 표현
+- [Google Labs DESIGN.md](https://github.com/google-labs-code/design.md): 디자인 값과 이유를 함께 기록하는 형식
 
-- [GOV.UK Design System](https://design-system.service.gov.uk/): 구성과 시각적 접근 참고
-- [Google Labs DESIGN.md](https://github.com/google-labs-code/design.md): 값과 이유를 함께 기록하는 형식 참고
-- 사용자 제공 yeol.dev 게시물: Orange Square의 시각적 방향 참고. 사진 원본은 포함하지 않습니다.
-
-Orange Square은 이번 작업에서 작성한 개인용 스타일이며 GOV.UK의 공식 구현이 아닙니다. [검증 기록](VERIFICATION.md)과 [변경 기록](CHANGELOG.md)을 함께 관리합니다.
+dark-colors 등 일부 블록은 이 저장소의 확장입니다. Orange Square는 GOV.UK의 공식 구현이 아닙니다. [검증 기록](VERIFICATION.md)과 [변경 기록](CHANGELOG.md)을 관리합니다.

@@ -8,7 +8,7 @@ import { root } from '../scripts/library.mjs';
 
 function fixture(t) {
   const directory=fs.mkdtempSync(path.join(os.tmpdir(),'orange-square-'));
-  for (const name of ['scripts','templates','styles','examples','previews','catalog.json','README.md','CHANGELOG.md','CONTRIBUTING.md','VERIFICATION.md']) fs.cpSync(path.join(root,name),path.join(directory,name),{recursive:true});
+  for (const name of ['scripts','templates','styles','examples','previews','guides','AGENTS.md','catalog.json','README.md','CHANGELOG.md','CONTRIBUTING.md','VERIFICATION.md']) fs.cpSync(path.join(root,name),path.join(directory,name),{recursive:true});
   t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));
   return directory;
 }

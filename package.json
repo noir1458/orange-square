@@ -1,14 +1,17 @@
 {
   "name": "orange-square",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
-  "description": "Reusable personal design styles for blogs, web apps, and carousels",
+  "description": "Reusable design rules, tokens, components, and layout examples",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "check": "node scripts/check.mjs",
     "test": "node --test",
     "export": "node scripts/export.mjs",
-    "new-style": "node scripts/new-style.mjs"
+    "new-style": "node scripts/new-style.mjs",
+    "build:docs": "python3 scripts/build-docs.py"
   }
 }

@@ -54,7 +54,7 @@
       post.hidden = !match;
       if (match) count++;
     });
-    announce(document.querySelector('[data-search-summary]'), `샘플 글 ${count}개${query ? ' · 검색: ' + search.value.trim() : ''}`);
+    announce(document.querySelector('[data-search-summary]'), `디자인 문서 ${count}개${query ? ' · 검색: ' + search.value.trim() : ''}`);
     const empty = document.querySelector('[data-empty]');
     if (empty) empty.hidden = count > 0;
   }
@@ -79,15 +79,15 @@
     const previewName = document.querySelector('[data-preview-name]');
     const previewTag = document.querySelector('[data-preview-tag]');
     function preview() {
-      previewName.textContent = name.value.trim() || '나의 기록실';
+      previewName.textContent = name.value.trim() || '기본 컴포넌트';
       previewTag.hidden = !form.querySelector('[name=notice]').checked;
     }
     try {
-      const saved = JSON.parse(localStorage.getItem('orange-square-demo-settings') || 'null');
+      const saved = JSON.parse(localStorage.getItem('orange-square-component-settings-v2') || 'null');
       if (saved && typeof saved.displayName === 'string') {
         name.value = saved.displayName;
-        if (['study','general'].includes(saved.category)) form.querySelector('[name=category]').value = saved.category;
-        if (['public','private'].includes(saved.visibility)) form.querySelector(`[name=visibility][value="${saved.visibility}"]`).checked = true;
+        if (['color','layout'].includes(saved.category)) form.querySelector('[name=category]').value = saved.category;
+        if (['global','local'].includes(saved.visibility)) form.querySelector(`[name=visibility][value="${saved.visibility}"]`).checked = true;
         form.querySelector('[name=notice]').checked = Boolean(saved.notice);
       }
     } catch {}
@@ -105,12 +105,12 @@
       }
       const data = Object.fromEntries(new FormData(form)); data.notice = Boolean(form.querySelector('[name=notice]').checked);
       try {
-        localStorage.setItem('orange-square-demo-settings', JSON.stringify(data));
+        localStorage.setItem('orange-square-component-settings-v2', JSON.stringify(data));
         announce(formStatus, '✓ 이 브라우저에 저장했어요. 새로고침해도 유지돼요.');
       } catch { announce(formStatus, '미리보기에 적용했어요. 이 브라우저에서는 저장을 사용할 수 없어요.'); }
     });
     form.addEventListener('reset', () => {
-      try { localStorage.removeItem('orange-square-demo-settings'); } catch {}
+      try { localStorage.removeItem('orange-square-component-settings-v2'); } catch {}
       setTimeout(() => { name.removeAttribute('aria-invalid'); name.setAttribute('aria-describedby','name-help'); error.hidden = true; preview(); announce(formStatus,'데모 입력을 초기화했어요.'); }, 0);
     });
   }
