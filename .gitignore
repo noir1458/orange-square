@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+*.log
+.openai/.state/
+.openai/
+dist/
+coverage/
+*.zip

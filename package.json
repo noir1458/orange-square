@@ -1,0 +1,14 @@
+{
+  "name": "personal-design-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable personal design styles for blogs, web apps, and carousels",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "export": "node scripts/export.mjs",
+    "new-style": "node scripts/new-style.mjs"
+  }
+}

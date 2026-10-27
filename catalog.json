@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "default_style": "plain-gov",
+  "styles": [
+    {
+      "id": "plain-gov",
+      "name": "PLAIN",
+      "version": "0.1.0",
+      "status": "ready",
+      "description": "GOV.UK의 명확한 구조와 무채색·주황색을 개인 블로그에 적용한 첫 스타일",
+      "media": ["blog", "webapp", "carousel"],
+      "design": "styles/plain-gov/DESIGN.md",
+      "example": "examples/plain-gov",
+      "preview": "previews/plain-gov/first-look.jpg"
+    }
+  ]
+}
